@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Travel Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Optional: Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <svg class="globe" viewBox="0 0 24 24" width="32" height="32" aria-hidden><path fill="currentColor" d="M12 2a10 10 0 100 20 10 10 0 000-20zM3.6 12a8.4 8.4 0 0116.8 0 8.35 8.35 0 01-.85 3.6 13.2 13.2 0 00-6.7 0A8.35 8.35 0 013.6 12z"></path></svg>
+        <h1 class="title">Travel Explorer</h1>
+      </div>
+      <div class="saved" id="savedCount">
+        ❤️ <span id="savedNumber">0</span> Saved
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="tabs">
+        <button id="tab-travel" class="tab active">Travel Destinations</button>
+        <button id="tab-education" class="tab">Study Abroad</button>
+      </div>
+
+      <div class="search-wrap">
+        <label class="search-icon" for="searchInput">🔎</label>
+        <input id="searchInput" class="search" placeholder="Search destinations..." />
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="cardsGrid" class="grid">
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div id="modal" class="modal">
+      <button id="modalClose" class="modal-close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div>Travel Explorer </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
